@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //  conat()- dot opretor
+
+
+        let arr1 = [1,2,3,4,5];
+        let arr2 = [6,7,8,9,10];
+        let arr3 = arr1.concat(arr2);
+        console.log(arr3); // [1,2,3,4,5,6,7,8,9,10]
+
+        //every()-
+
+
+        let arr4 = [2,4,6,8,10];
+        arr4.every(number => number%2==0);
+        console.log(arr4); // true
+        document.write(arr4);
+        // concat()- again 
+        let arr5 = [1,2,3,4,5];
+        let arr6 = [6,7,8,9,10];
+        let arr7 = arr5.concat(arr6);
+        console.log(arr7); // [1,2,3,4,5,6,7,8,9,10]
+
+
+        // filter - 
+
+        let arr8 = [10,20,30,40,50];
+        let res2 = arr8.filter((n) => n<20);
+        console.log(res2);
+
+        // Find - 
+        let res3 = arr8.find((n) => n>4);
+        console.log(res3);
+
+
+        // forEach - appling on the every element of array and give indiviuval result;
+
+
+        let array = [2,1,5,10,9];
+        array.forEach(n => console.log(n+2));
+
+
+        // Array.from() -
+
+        let star1 = "React";
+        let res5 = Array.from(star1);
+        console.log(res5); // ['R','e','a','c','t'];
+
+        //indexOf() -
+        let newarr = [1,2,3,4,5];
+        let res6 = newarr.indexOf(4);
+        console.log(res6); // 3
+
+        console.log(res5.indexOf('a'));
+
+        //Map() - it create a new array woth result of callling a function for every array element;
+
+        let res4 = array.map(n => n*2);
+        console.log(res4); // [4,2,10,20,18]
+
+        // reduce() - it reduce the array to a single value;
+
+        let arr9 = [1,2,3,4,5];
+        let res7 = arr9.reduce((s,n) => (s+n),0);
+        console.log(res7); // 15
+
+
+        //reverse() - it reverse the array;
+        let arr10 = [1,2,3,4,5];
+        let res8 = arr10.reverse();  
+
+        //--------------------------------
+        console.log(res8); // [5,4,3,2,1]
+        let str = ['a','b','c','d'];
+        let res9 =  str.reduce((s,n) => (s+n),'');
+        console.log(res9); // abcd
+
+        // task -- 
+
+        let students = [
+            {name:"ram",marks:20},
+            {name:"Deep",marks:22},
+            {name:"hari",marks:19},
+            {name:"Kartikay",marks:21},
+            {name:"sita",marks:18}
+        ];
+
+        // perform filter the name of students who passed (marks >= 50) 
+        // 2) create a new array of marks after adding 5 bonus marks 
+        //3) find the disrt student who scored more than 85
+        //4) find the total marks of all students using reduce method;
+        //5) print congratulation mesage for the passed student ;
+        
+        //    1)
+       
+        let pes = students.filter((s) => s.marks>=20);
+        console.log(pes);
+        
+        // 2)
+
+        let bonusmarks = students.map((s) => ({name:s.name, marks:s.marks+5}));
+        console.log(bonusmarks);
+        
+
+
+        
+    </script>
+</body>
+</html>
